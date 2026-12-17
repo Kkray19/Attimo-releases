@@ -5,7 +5,7 @@ notch. Attimo was formerly called Oriel and, before that, LocalNook.
 
 This repository holds only the release downloads and their notes. Attimo's source code is not published here.
 
-**The latest release is Attimo 0.1.1 beta** (the first was 0.1.0), for invited testers in the United States (not a full release): https://github.com/Kkray19/Attimo-releases/releases/latest. It is for the Mac only; Attimo Companion for the iPhone is not out yet.
+**The latest release is Attimo 0.1.2 beta** (the first was 0.1.0), for invited testers in the United States (not a full release): https://github.com/Kkray19/Attimo-releases/releases/latest. It is for the Mac only; Attimo Companion for the iPhone is not out yet.
 
 ## Download
 
